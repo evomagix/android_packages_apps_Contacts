@@ -18,7 +18,7 @@
     android:id="@+id/toolbar_parent"
     android:orientation="vertical"
     android:layout_width="match_parent"
-    android:elevation="@dimen/tab_elevation"
+    android:elevation="0dp"
     android:layout_height="wrap_content" >
 
     <FrameLayout
